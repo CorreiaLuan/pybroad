@@ -1,0 +1,5 @@
+comtypes==1.4.8
+pywin32==308
+pythonnet==3.0.3
+python-dotenv==1.0.1
+pandas

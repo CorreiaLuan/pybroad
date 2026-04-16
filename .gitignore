@@ -1,0 +1,9 @@
+.env
+.env.example
+.venv/
+__pycache__/
+*.pyc
+run_log.txt
+ibovespa_12m.html
+petr4_data.csv
+petr4_simple.csv
